@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v1.2.0] - 2026-12-18
+
+### Added
+- `pdssp:method` is required on Items
+- `pdssp:wavelength_type` is required for the Image, Image mosaic and Orthoimage product types
+- STAC common metadata `platform`, `mission` and `instruments` are constrained to PDSSP Thesaurus values
+
+### Changed
+- Required ssys extension is now v1.2.0; both `stac-extensions.github.io/ssys/` and the temporary `pdssp.github.io/ssys/` fork are accepted
+- Updated product extension to v1.1.0 in examples
+
 ## [v1.1.0] - 2026-10-18
 
 ### Added
@@ -119,6 +130,7 @@ Fixed:
 - Added required properties field to Collection examples
 - Fixed JSON formatting in collection.json
 
-[Unreleased]: <https://github.com/pdssp/stacplanet/compare/v1.1.0...HEAD>
+[Unreleased]: <https://github.com/pdssp/stacplanet/compare/v1.2.0...HEAD>
+[v1.2.0]: <https://github.com/pdssp/stacplanet/tree/v1.2.0>
 [v1.1.0]: <https://github.com/pdssp/stacplanet/tree/v1.1.0>
 [v1.0.0]: <https://github.com/pdssp/stacplanet/tree/v1.0.0>

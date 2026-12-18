@@ -51,7 +51,14 @@
             {
               "contains": {
                 "type": "string",
-                "pattern": "pdssp\\.github\\.io/ssys/"
+                "anyOf": [
+                  {
+                    "pattern": "pdssp\\.github\\.io/ssys/"
+                  },
+                  {
+                    "pattern": "stac-extensions\\.github\\.io/ssys/"
+                  }
+                ]
               }
             },
             {
@@ -253,7 +260,14 @@
             {
               "contains": {
                 "type": "string",
-                "pattern": "pdssp\\.github\\.io/ssys/"
+                "anyOf": [
+                  {
+                    "pattern": "pdssp\\.github\\.io/ssys/"
+                  },
+                  {
+                    "pattern": "stac-extensions\\.github\\.io/ssys/"
+                  }
+                ]
               }
             },
             {

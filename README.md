@@ -1,7 +1,7 @@
 # STACPlanet Extension Specification
 
 - **Title:** PDSSP Planetary Data Schema for STACPlanet
-- **Identifier:** <https://pdssp.github.io/stacplanet/v1.1.0/schema.json>
+- **Identifier:** <https://pdssp.github.io/stacplanet/v1.2.0/schema.json>
 - **Field Name Prefix:** pdssp
 - **Scope:** Item, Collection
 - **Extension [Maturity Classification](https://github.com/radiantearth/stac-spec/tree/master/extensions/README.md#extension-maturity):** Proposal
